@@ -1,7 +1,7 @@
 from models import Student, Course
 from storage import save_data, load_data
  
-students = [Student(1, "Asha", 20)]
+students = [Student(1, "Karthi", 19)]
 courses = [Course(1, "Python")]
  
 students[0].enroll("Python")
